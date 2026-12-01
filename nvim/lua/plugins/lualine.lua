@@ -4,7 +4,6 @@ return {
   event = "VeryLazy",
   opts = {
     theme = { "tokyonight" },
-    extensions = { "symbols-outline" },
     sections = {
       lualine_c = {
         LazyVim.lualine.root_dir(),
