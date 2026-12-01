@@ -2,12 +2,10 @@ local actions = require("fzf-lua").actions
 return {
   {
     "ibhagwan/fzf-lua",
-    dependencies = { "nvim-mini/mini.icons" },
+    dependencies = { "nvim-tree/nvim-web-devicons" },
     opts = {
-      defaults = {
-        file_icons = "mini",
-        previewer = "bat",
-      },
+      file_icons = "devicons",
+      previewer = "bat",
       actions = {
         files = {
           true,
