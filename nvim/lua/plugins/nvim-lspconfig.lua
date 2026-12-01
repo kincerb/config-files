@@ -30,13 +30,13 @@ return {
         },
       },
       jinja_lsp = { settings = { filetypes = { "jinja" } } },
-      nginx_language_server = {
-        settings = {
-          nginx_language_server = {
-            filetypes = { "nginx" },
-          },
-        },
-      },
+      -- nginx_language_server = {
+      --   settings = {
+      --     nginx_language_server = {
+      --       filetypes = { "nginx" },
+      --     },
+      --   },
+      -- },
       ruff = {
         cmd_env = { RUFF_TRACE = "messages" },
         init_options = {
